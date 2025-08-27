@@ -1,0 +1,5 @@
+# Ignore KiCad lock and backup files
+*.lck
+*-backups/
+*.bak
+*.tmp
